@@ -1,13 +1,13 @@
 import { Mail, ArrowUpRight } from 'lucide-react'
-import { FaGithub, FaLinkedin } from 'react-icons/fa'
+import socialLinks from '../socialLinks'
 
 function Contact() {
   return (
-    <section id="contact" className="contact-section">
+    <section id="contact" className="contact-section" data-reveal>
 
       <div className="container contact-container">
 
-        <p className="section-label">CONTACT</p>
+        <p className="section-label">CONTACT <span>05 / SAY HELLO</span></p>
 
         <h2>Let's connect.</h2>
 
@@ -18,27 +18,19 @@ function Contact() {
 
         <div className="contact-links">
 
-          <a
-            href="https://www.linkedin.com/in/muhammad-umer-akhtar-7ba157363/"
-            target="_blank"
-            rel="noreferrer"
-            className="contact-button"
-          >
-            <FaLinkedin size={20} />
-            LinkedIn
-            <ArrowUpRight size={17} />
-          </a>
-
-          <a
-            href="https://github.com/Umerakhtar"
-            target="_blank"
-            rel="noreferrer"
-            className="contact-button"
-          >
-            <FaGithub size={20} />
-            GitHub
-            <ArrowUpRight size={17} />
-          </a>
+          {socialLinks.map(({ href, label, icon: Icon }) => (
+            <a
+              href={href}
+              key={href}
+              target="_blank"
+              rel="noreferrer"
+              className="contact-button"
+            >
+              <Icon size={20} />
+              {label}
+              <ArrowUpRight size={17} />
+            </a>
+          ))}
 
           <a
             href="mailto:umerakhter.286@gmail.com"

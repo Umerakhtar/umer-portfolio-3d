@@ -1,80 +1,54 @@
-import { Monitor, Network, Terminal, Wrench } from 'lucide-react'
+import { ArrowDownRight, Headset, MessageSquareText, ScanSearch } from 'lucide-react'
 
 function About() {
-  const areas = [
-    {
-      icon: Monitor,
-      title: 'Desktop Support',
-      text: 'Windows troubleshooting, system configuration, software and hardware support.'
-    },
-    {
-      icon: Network,
-      title: 'Networking',
-      text: 'DNS, DHCP, TCP/IP, connectivity troubleshooting and network diagnostics.'
-    },
-    {
-      icon: Terminal,
-      title: 'PowerShell & Python',
-      text: 'Building scripts and practical tools to automate repetitive IT tasks.'
-    },
-    {
-      icon: Wrench,
-      title: 'Problem Solving',
-      text: 'Breaking technical problems down and finding practical solutions.'
-    }
-  ]
-
   return (
-    <section id="about" className="section">
-
+    <section id="about" className="section" data-reveal>
       <div className="container">
-
         <div className="section-heading">
-          <p className="section-label">ABOUT ME</p>
-          <h2>Technology is only useful when it solves problems.</h2>
+          <p className="section-label">ABOUT ME <span>01 / PROFILE</span></p>
+          <h2>Support that starts<br />with <em>listening.</em></h2>
         </div>
 
         <div className="about-layout">
-
           <div className="about-text">
             <p>
-              I am an IT Support professional focused on developing practical
-              technical skills and solving real-world technology problems.
+              I&apos;m an aspiring IT Support Specialist with practical
+              troubleshooting experience, strong communication skills, and a
+              genuine interest in helping people get the most from their
+              technology.
             </p>
-
             <p>
-              My interests include Windows administration, Linux,
-              networking, PowerShell, Python automation, and technical
-              troubleshooting.
+              I&apos;m building my knowledge across Windows, Linux, and
+              networking, and enjoy working through technical issues carefully
+              and explaining solutions clearly.
             </p>
-
-            <p>
-              I believe the best way to learn IT is by actually building,
-              troubleshooting, and documenting things — which is why I create
-              practical projects alongside my studies.
-            </p>
+            <a className="text-link" href="#contact">
+              Let&apos;s connect <ArrowDownRight size={17} />
+            </a>
           </div>
 
-          <div className="about-grid">
-
-            {areas.map((area) => {
-              const Icon = area.icon
-
-              return (
-                <div className="about-card" key={area.title}>
-                  <Icon size={24} />
-                  <h3>{area.title}</h3>
-                  <p>{area.text}</p>
-                </div>
-              )
-            })}
-
+          <div className="about-principles">
+            <article className="principle-card">
+              <span className="principle-number">01</span>
+              <Headset size={21} />
+              <h3>People first</h3>
+              <p>Clear, considerate support that keeps the person in focus.</p>
+            </article>
+            <article className="principle-card">
+              <span className="principle-number">02</span>
+              <ScanSearch size={21} />
+              <h3>Methodical thinking</h3>
+              <p>Break down the issue, check the details, and work toward a solution.</p>
+            </article>
+            <article className="principle-card">
+              <span className="principle-number">03</span>
+              <MessageSquareText size={21} />
+              <h3>Clear communication</h3>
+              <p>Make technical information easier to understand and act on.</p>
+            </article>
           </div>
-
         </div>
-
       </div>
-
     </section>
   )
 }

@@ -3,13 +3,13 @@ import { FaGithub } from 'react-icons/fa'
 
 function Projects() {
   return (
-    <section id="projects" className="section">
+    <section id="projects" className="section" data-reveal>
 
       <div className="container">
 
         <div className="section-heading">
-          <p className="section-label">PROJECTS</p>
-          <h2>Things I've built.</h2>
+          <p className="section-label">SELECTED PROJECTS <span>03 / WORK</span></p>
+          <h2>Tools for everyday<br /><em>IT support.</em></h2>
           <p>
             Practical projects designed to strengthen my IT support,
             troubleshooting, scripting and automation skills.
@@ -35,8 +35,8 @@ function Projects() {
             <h3>Windows IT Support Toolkit</h3>
 
             <p>
-              A PowerShell-based toolkit designed to assist with common
-              Windows troubleshooting and support tasks.
+              A PowerShell-based toolkit for common Windows troubleshooting
+              and support tasks.
             </p>
 
             <ul>
@@ -81,9 +81,8 @@ function Projects() {
             <h3>Python Help Desk Toolkit</h3>
 
             <p>
-              A Python desktop application for system information,
-              CPU/RAM monitoring, connectivity tests, network commands
-              and support report generation.
+              A planned help desk project. Development is in progress; details
+              will be added as the toolkit takes shape.
             </p>
 
             <div className="project-tags">
@@ -94,28 +93,6 @@ function Projects() {
 
           </article>
 
-
-          <article className="project-card">
-
-            <div className="project-top">
-              <span className="project-number">03</span>
-              <span className="project-status">COMING SOON</span>
-            </div>
-
-            <h3>More IT Projects</h3>
-
-            <p>
-              Future projects covering Linux, networking, automation,
-              system administration and technical support.
-            </p>
-
-            <div className="project-tags">
-              <span>Linux</span>
-              <span>Networking</span>
-              <span>Automation</span>
-            </div>
-
-          </article>
 
         </div>
 

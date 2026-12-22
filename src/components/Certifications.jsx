@@ -1,8 +1,26 @@
 import { Award, GraduationCap } from 'lucide-react'
 
+const certifications = [
+  {
+    icon: Award,
+    title: 'Google IT Support Professional Certificate',
+    description: 'Coursera · Completed January 2026',
+  },
+  {
+    icon: GraduationCap,
+    title: 'Intermediate in Computer Science (ICS)',
+    description: 'Computer Science background',
+  },
+  {
+    icon: GraduationCap,
+    title: 'B.Com',
+    description: 'Allama Iqbal Open University · In Progress',
+  },
+]
+
 function Certifications() {
   return (
-    <section id="certifications" className="section">
+    <section id="certifications" className="section" data-reveal>
 
       <div className="container">
 
@@ -12,34 +30,15 @@ function Certifications() {
         </div>
 
         <div className="certifications">
-
-          <div className="certification">
-            <Award size={25} />
-
-            <div>
-              <h3>Google IT Support Professional Certificate</h3>
-              <p>Coursera · Completed January 2026</p>
+          {certifications.map(({ icon: Icon, title, description }) => (
+            <div className="certification" key={title}>
+              <Icon size={25} />
+              <div>
+                <h3>{title}</h3>
+                <p>{description}</p>
+              </div>
             </div>
-          </div>
-
-          <div className="certification">
-            <GraduationCap size={25} />
-
-            <div>
-              <h3>Intermediate in Computer Science (ICS)</h3>
-              <p>Computer Science background</p>
-            </div>
-          </div>
-
-          <div className="certification">
-            <GraduationCap size={25} />
-
-            <div>
-              <h3>B.Com</h3>
-              <p>Allama Iqbal Open University · In Progress</p>
-            </div>
-          </div>
-
+          ))}
         </div>
 
       </div>
